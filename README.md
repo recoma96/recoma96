@@ -12,6 +12,11 @@
 * Archisketch | Python Developer (Intern) | 2020.09.01 ~ 2020.12.31 | 4 months
 
 
+# 🛠Tech Stacks
+* **Core**: **Python**, Django, MySQL, Redis, Celery, AWS(EC2, RDB, Lambda, etc...), Docker
+* **Expanding**: **FastAPI**, **Typescript**, NestJS, PostgreSQL, React(Web, Native)
+
+
 # 🚧Projects
 
 ## 🥾 [WalkRoadMap](https://github.com/walkroadmap)
@@ -25,10 +30,6 @@
 * 사용 빈도가 높지 않은 내부 API 특성을 고려해 EC2 대신 AWS Lambda 기반 Serverless 구조 적용
 * 향후 수집 데이터를 기반으로 코스 탐색 및 데이터 자동화 및 기반 서비스 개발 예정
 * **Tech:** Python · AWS Lambda
-
-# 🛠Tech Stacks
-* **Core**: **Python**, Django, MySQL, Redis, Celery, AWS(EC2, RDB, Lambda, etc...), Docker
-* **Expanding**: **FastAPI**, **Typescript**, NestJS, PostgreSQL, React(Web, Native)
 
 ## 📈MyStocks Data Collector
 투자 데이터 수집·적재 배치 인프라
