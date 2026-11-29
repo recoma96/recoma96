@@ -13,20 +13,6 @@
 
 
 # 🚧Projects
-## 📈MyStocks Data Collector
-투자 데이터 수집·적재 배치 인프라
-
-✅ 운영 중
-> 토스증권 계좌의 보유 종목·수익률·매수/매도 내역을 주기적으로 수집해 S3에 적재하는 개인 프로젝트 MyStocks의 데이터 수집·배치 인프라
-* 토스증권 OpenAPI를 async로 병렬 호출해 보유 종목, 수익률, 비교군(VOO/QQQ) 시세, 체결 내역 수집
-* S3 + Parquet 데이터 인프라 구축, DuckDB로 SQL 가공 후 view JSON 생성
-* CloudFront + WAF IP Set으로 개인 투자 정보 접근 통제
-* Lightsail + crontab 기반 정기 배치, 월 약 $7 수준으로 운영
-* **Tech:** Python · uv · DuckDB · AWS(S3, CloudFront, WAF, Lightsail)
-
-### Repository
-- [📊 Data Collector](https://github.com/recoma96/mystocks-data-collector)
-- [🌐 Web Dashboard](https://github.com/recoma96/mystocks)
 
 ## 🥾 [WalkRoadMap](https://github.com/walkroadmap)
 위치·도보 코스 데이터 수집 및 관리 플랫폼
@@ -43,3 +29,18 @@
 # 🛠Tech Stacks
 * **Core**: **Python**, Django, MySQL, Redis, Celery, AWS(EC2, RDB, Lambda, etc...), Docker
 * **Expanding**: **FastAPI**, **Typescript**, NestJS, PostgreSQL, React(Web, Native)
+
+## 📈MyStocks Data Collector
+투자 데이터 수집·적재 배치 인프라
+
+⚠️ 운영 종료 예정 (사유: WalkRoadMap 프로젝트에 집중 + 지수추종만 할 계획)
+> 토스증권 계좌의 보유 종목·수익률·매수/매도 내역을 주기적으로 수집해 S3에 적재하는 개인 프로젝트 MyStocks의 데이터 수집·배치 인프라
+* 토스증권 OpenAPI를 async로 병렬 호출해 보유 종목, 수익률, 비교군(VOO/QQQ) 시세, 체결 내역 수집
+* S3 + Parquet 데이터 인프라 구축, DuckDB로 SQL 가공 후 view JSON 생성
+* CloudFront + WAF IP Set으로 개인 투자 정보 접근 통제
+* Lightsail + crontab 기반 정기 배치, 월 약 $7 수준으로 운영
+* **Tech:** Python · uv · DuckDB · AWS(S3, CloudFront, WAF, Lightsail)
+
+### Repository
+- [📊 Data Collector](https://github.com/recoma96/mystocks-data-collector)
+- [🌐 Web Dashboard](https://github.com/recoma96/mystocks)
